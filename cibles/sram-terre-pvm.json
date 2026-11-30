@@ -100,6 +100,10 @@
       "694": {
         "multiplicateur_final": 1.1
       },
+      "7754": {
+        "multiplicateur_final": 1.04,
+        "tackleEvade": 10
+      },
       "8698": {
         "multiplicateur_final": 1.2
       }

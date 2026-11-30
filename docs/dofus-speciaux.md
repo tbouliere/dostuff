@@ -13,6 +13,9 @@ cumulable** que la base ne décrit pas (ligne d'effet vide dans `item_effects`).
     (ex. Argenté Scintillant, ajouté le 2026-11-27 pour qu'il soit comparé à ses concurrents à sa juste valeur).
 - **Valorisé par défaut** (validé le 2026-11-30) : le Pourpre (`multiplicateur_final: 1.10`), imposé ou non.
   Avant, l'Argenté était seul à compter son effet conditionnel et revenait dans presque tous les stuffs (≈ 5 % du score).
+- **Dofus Ocre (7754), valorisé par défaut** (l'utilisateur, 2026-11-30) : même +1 PA en base que le Remueur (16333),
+  plus un passif (ligne d'effet 984 vide en base). Modélisation : `multiplicateur_final: 1.04` + `tackleEvade: 10`
+  (voir la ligne du tableau). Il passe ainsi toujours devant le Remueur.
 - **Domakuro : uniquement sur demande explicite** de l'utilisateur (l'utilisateur, 2026-11-30) : son effet se
   déclenche difficilement. Ne pas le proposer d'office ; sans demande, seule sa caractéristique fixe compte.
 - **Argenté Scintillant : PvP uniquement** (l'utilisateur, 2026-11-30) : en PvM, il ne se déclenche jamais en
@@ -20,7 +23,7 @@ cumulable** que la base ne décrit pas (ligne d'effet vide dans `item_effects`).
   Le profilage demande si le personnage joue en PvM ou en PvP.
 - Sinon, ils ne sont considérés que pour leurs caractéristiques fixes.
 - On retient toujours le **cumul maximal** de l'effet.
-- Seuls ces 8 Dofus sont traités (les plus importants ; d'autres objets similaires existent peut-être).
+- Seuls ces 9 Dofus sont traités (les plus importants ; d'autres objets similaires existent peut-être).
 
 ## Liste
 
@@ -34,3 +37,4 @@ cumulable** que la base ne décrit pas (ligne d'effet vide dans `item_effects`).
 | 18043 | Dofus Abyssal | — | début de tour : +1 PM si aucun ennemi au contact, sinon +1 PA | `pm_contrainte: 1` : +1 PM pour la contrainte PM (6 PM avec 5 PM de stuff) |
 | 8698 | Dofus Nébuleux | — | tours impairs : −10 % soins finaux, **+20 % dommages finaux** ; tours pairs : **−10 % dommages finaux**, +20 % soins finaux | multiplicateur final (docs/degats.md §4) : choix posé à l'utilisateur au profilage : ×1,05 en moyenne (×1,20 / ×0,90) ou ×1,20 si la rotation concentre les dégâts sur les tours impairs (`multiplicateur_final`) ; soins ignorés |
 | 20286 | Dofus Argenté Scintillant | +300 Vitalité | passage sous 20 % de PV → soigné de 30 % de ses PV, et +20 % dommages finaux pendant 1 tour au début du tour suivant ; 1 fois par combat | `soin_pv_pct: 30` (PV effectifs : 30 % des PV valorisés au poids de la Vitalité, hors contrainte de PV) + `multiplicateur_final: 1.02` (+20 % sur 1 tour d'un combat de référence de 10 tours) |
+| 7754 | Dofus Ocre | +1 PA | début de tour : +1 PA si aucune attaque ennemie subie depuis le tour précédent, sinon +20 Fuite | hypothèse 1 tour sur 2 (validée par l'utilisateur) : +1 PA sur 12 ≈ ×13/12 des dégâts du tour → `multiplicateur_final: 1.04` (1 + 0,083 × 50 %) + `tackleEvade: 10` (20 × 50 %) |

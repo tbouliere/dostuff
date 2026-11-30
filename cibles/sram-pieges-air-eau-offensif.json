@@ -136,6 +136,10 @@
         "airElementResistPercent": 10,
         "neutralElementResistPercent": 10
       },
+      "7754": {
+        "multiplicateur_final": 1.04,
+        "tackleEvade": 10
+      },
       "23237": {
         "allDamageBonus": 64
       }

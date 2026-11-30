@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "nom": "sram-terre-brumaire",
+  "demande": "test un mode terre brumaire aussi (Sram Terre, Frisson de Brumaire imposé, mixte mêlée, réglages du Sram Eau offensif)",
+  "classe": {
+    "id": 4,
+    "nom": "Sram"
+  },
+  "points": {
+    "mode": "auto",
+    "minimum": {}
+  },
+  "contraintes": {
+    "actionPoints": {
+      "min": 12,
+      "strict": true
+    },
+    "movementPoints": {
+      "min": 6,
+      "strict": false,
+      "penalite": 400
+    },
+    "range": {
+      "min": 6,
+      "strict": false,
+      "penalite": 150
+    }
+  },
+  "degats": {
+    "cible": {
+      "resistances_pct": {},
+      "resistances_fixes": {}
+    },
+    "sorts": [
+      {
+        "sort": "Piège Mortel",
+        "id": 12921,
+        "element": "Terre",
+        "type": "piege",
+        "portee": "distance",
+        "normal": [
+          39,
+          43
+        ],
+        "critique": null,
+        "critique_base_pct": 0,
+        "poids": 2
+      },
+      {
+        "sort": "Perfidie",
+        "id": 12949,
+        "element": "Terre",
+        "type": "sort",
+        "portee": "melee",
+        "normal": [
+          56,
+          60
+        ],
+        "critique": [
+          62,
+          66
+        ],
+        "critique_base_pct": 25,
+        "poids": 1
+      },
+      {
+        "sort": "Truanderie",
+        "id": 12902,
+        "element": "Terre",
+        "type": "sort",
+        "portee": "distance",
+        "normal": [
+          26,
+          29
+        ],
+        "critique": [
+          31,
+          35
+        ],
+        "critique_base_pct": 15,
+        "poids": 1
+      }
+    ]
+  },
+  "bonus": {
+    "vitality": 0.15,
+    "earthElementResistPercent": 4,
+    "fireElementResistPercent": 4,
+    "waterElementResistPercent": 4,
+    "airElementResistPercent": 4,
+    "neutralElementResistPercent": 4,
+    "tackleEvade": 0.5
+  },
+  "objets": {
+    "imposes": [
+      20355
+    ],
+    "interdits": [],
+    "effets_conditionnels": {
+      "694": {
+        "multiplicateur_final": 1.1
+      },
+      "7754": {
+        "multiplicateur_final": 1.04,
+        "tackleEvade": 10
+      }
+    }
+  },
+  "critique": "auto",
+  "forgemagie": {
+    "exo_pa": true,
+    "exo_pm": true,
+    "transcendance": true,
+    "dracorunes": true
+  },
+  "analyse": "Sram Terre, rotation mixte : Piège Mortel ×2 (jet moyen 41, ligne normale, sans l’hypothèse cible < 50 % PV), Perfidie au contact (58, crit 64, 25 %), Truanderie à distance (27,5, crit 33, 15 %). Jet moyen pondéré ≈ 42 → 1 Puissance ≈ 0,42 dégât par ligne, 1 Dommage = 1. Pièges : Puissance/Dommages pièges utiles ; Perfidie compte le % mêlée, les autres le % distance. Mêmes réglages que sram-eau-offensif : 12 PA strict, 6 PM (−400) et +6 PO (−150) en compromis (Piège Mortel et Truanderie à portée modifiable), poids défensifs faibles, Dracorunes, critique auto. Frisson de Brumaire (20355) imposé pour ses caractéristiques. Pourpre valorisé (règle par défaut), ni Argenté (PvM) ni Domakuro."
+}

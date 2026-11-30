@@ -112,6 +112,10 @@
     "effets_conditionnels": {
       "694": {
         "multiplicateur_final": 1.1
+      },
+      "7754": {
+        "multiplicateur_final": 1.04,
+        "tackleEvade": 10
       }
     }
   },

@@ -11,9 +11,12 @@ cumulable** que la base ne décrit pas (ligne d'effet vide dans `item_effects`).
   - **imposés** (`objets.imposes`) : toujours portés ;
   - ou seulement **valorisés** : l'optimiseur les essaie toujours et compte leur effet quand il les retient
     (ex. Argenté Scintillant, ajouté le 2026-11-27 pour qu'il soit comparé à ses concurrents à sa juste valeur).
-- **Valorisés par défaut** (validé le 2026-11-30) : dans toute cible qui valorise l'Argenté Scintillant, le Pourpre
-  (`multiplicateur_final: 1.10`) et le Domakuro (`allDamageBonus: 64`) le sont aussi, imposés ou non. Sinon
-  l'Argenté, seul à compter son effet conditionnel, revenait dans presque tous les stuffs (≈ 5 % du score).
+- **Valorisés par défaut** (validé le 2026-11-30) : le Pourpre (`multiplicateur_final: 1.10`) et le Domakuro
+  (`allDamageBonus: 64`), imposés ou non. Avant, l'Argenté était seul à compter son effet conditionnel et revenait
+  dans presque tous les stuffs (≈ 5 % du score).
+- **Argenté Scintillant : PvP uniquement** (l'utilisateur, 2026-11-30) : en PvM, il ne se déclenche jamais en
+  pratique. Pour une cible PvM, ne pas mettre 20286 dans `effets_conditionnels` (seuls ses +300 Vitalité comptent).
+  Le profilage demande si le personnage joue en PvM ou en PvP.
 - Sinon, ils ne sont considérés que pour leurs caractéristiques fixes.
 - On retient toujours le **cumul maximal** de l'effet.
 - Seuls ces 8 Dofus sont traités (les plus importants ; d'autres objets similaires existent peut-être).

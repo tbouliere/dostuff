@@ -129,11 +129,19 @@
   },
   "objets": {
     "imposes": [],
-    "interdits": [22020],
+    "interdits": [
+      22020
+    ],
     "effets_conditionnels": {
+      "694": {
+        "multiplicateur_final": 1.1
+      },
       "20286": {
         "soin_pv_pct": 30,
         "multiplicateur_final": 1.02
+      },
+      "23237": {
+        "allDamageBonus": 64
       }
     }
   },

@@ -6,5 +6,4 @@ data/*wal
 
 .env
 resultats/
-cibles/
 .claude/settings.local.json

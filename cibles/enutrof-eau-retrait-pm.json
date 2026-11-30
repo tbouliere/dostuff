@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "nom": "enutrof-eau-retrait-pm",
+  "demande": "un stuff pour enutrof eau avec au moins 200 de ret pm",
+  "classe": { "id": 3, "nom": "Enutrof" },
+  "points": { "mode": "auto", "minimum": {} },
+  "contraintes": {
+    "actionPoints": { "min": 12, "strict": true },
+    "movementPoints": { "min": 6, "strict": false, "penalite": 400 },
+    "range": { "min": 6, "strict": false, "penalite": 150 },
+    "mpReduction": { "min": 200, "strict": false, "penalite": 20 }
+  },
+  "degats": {
+    "cible": { "resistances_pct": {}, "resistances_fixes": {} },
+    "sorts": [
+      { "sort": "Pelle Aurifère", "id": 13343, "element": "Eau", "type": "sort", "portee": "distance",
+        "normal": [33, 37], "critique": [40, 44], "critique_base_pct": 15, "poids": 1 },
+      { "sort": "Pelle des Anciens", "id": 13345, "element": "Eau", "type": "sort", "portee": "distance",
+        "normal": [40, 44], "critique": [48, 53], "critique_base_pct": 15, "poids": 1 },
+      { "sort": "Orpaillage (impact)", "id": 13363, "element": "Eau", "type": "sort", "portee": "distance",
+        "normal": [28, 32], "critique": [34, 38], "critique_base_pct": 25, "poids": 0.333 },
+      { "sort": "Orpaillage (2e ligne à l'impact)", "id": 13363, "element": "Eau", "type": "sort", "portee": "distance",
+        "normal": [10, 12], "critique": [13, 15], "critique_base_pct": 25, "poids": 0.333 },
+      { "sort": "Orpaillage (déclenchement sur retrait PM)", "id": 29769, "element": "Eau", "type": "sort", "portee": "distance",
+        "normal": [10, 12], "critique": [13, 15], "critique_base_pct": 25, "poids": 1.333 },
+      { "sort": "Obsolescence", "id": 13360, "element": "Eau", "type": "sort", "portee": "distance",
+        "normal": [26, 30], "critique": [31, 36], "critique_base_pct": 10, "poids": 0.333 },
+      { "sort": "Tamisage (cible centrale)", "id": 13370, "element": "Eau", "type": "sort", "portee": "distance",
+        "normal": [25, 29], "critique": [30, 35], "critique_base_pct": 15, "poids": 0.333 }
+    ]
+  },
+  "bonus": {
+    "vitality": 0.15,
+    "earthElementResistPercent": 4, "fireElementResistPercent": 4, "waterElementResistPercent": 4,
+    "airElementResistPercent": 4, "neutralElementResistPercent": 4,
+    "tackleEvade": 0.5
+  },
+  "objets": {
+    "imposes": [22014],
+    "interdits": [],
+    "effets_conditionnels": {}
+  },
+  "analyse": "Enutrof Eau retrait PM, à distance. Variantes Eau retenues (chacune dans une paire différente) : Pelle Aurifère (plutôt que Tourbière), Pelle des Anciens (plutôt que Gisement), Orpaillage (plutôt que Force de l'Âge), Obsolescence (plutôt qu'Abattement ; ligne 26-30 contre un ennemi, la ligne 34-38 ne touche que les invocations), Tamisage (plutôt que Péremption). Rotation validée sur 3 tours à 12 PA : T1 Orpaillage + Pelle Aurifère + Pelle des Anciens, T2 Pelle Aurifère + Pelle des Anciens + Obsolescence, T3 Pelle Aurifère + Pelle des Anciens + Tamisage ; les 4 déclenchements d'Orpaillage (10-12, sur chaque tentative de retrait PM de Pelle Aurifère / Pelle des Anciens) sont consommés, soit 1,33 par tour ; % critique des déclenchements supposé égal à celui d'Orpaillage (25 %). Tamisage compté mono-cible, poussée de Pelle des Anciens non comptée. Typologie : ~4,7 lignes par tour pour ~124 de jet moyen, donc 1 Puissance ≈ 1,24 dégât/tour et 1 Dommage ≈ 4,7 : 1 Dommage ≈ 3,8 Puissance, profil plutôt Dommages fixes / Dommages Eau + Chance. Critique moyennement utile (10-25 % de base, écart critique ≈ +20 %). Portée utile (tous les sorts ont une portée modifiable, 1-5 à 1-7). Seuils : 12 PA strict, 6 PM (400/pt manquant) et +6 Portée (150/pt) en compromis, Retrait PM ≥ 200 en compromis à 20 par point manquant (choix utilisateur). Retrait PM total = objets + panoplies + Sagesse/10 (règle ajoutée à docs/personnage.md à cette occasion) : la Sagesse devient un choix de répartition des points. Prysmaradite Espryt (22014, +20 Retrait PA/PM, -20 Esquive PA/PM) imposée ; aucun Dofus à effet conditionnel retenu. Défense faible : Vitalité 0,15, 4 par % de résistance, Fuite 0,5."
+}

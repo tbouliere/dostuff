@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "nom": "forgelance-terre-distance",
+  "demande": "un forgelance terre critique ; on tapera tout le temps distance",
+  "classe": {
+    "id": 20,
+    "nom": "Forgelance"
+  },
+  "points": {
+    "mode": "auto",
+    "minimum": {}
+  },
+  "contraintes": {
+    "actionPoints": {
+      "min": 12,
+      "strict": true
+    },
+    "movementPoints": {
+      "min": 6,
+      "strict": false,
+      "penalite": 400
+    }
+  },
+  "degats": {
+    "cible": {
+      "resistances_pct": {},
+      "resistances_fixes": {}
+    },
+    "sorts": [
+      {
+        "sort": "Lance-pierre (2 cibles, zone non dégressive)",
+        "id": 23719,
+        "element": "Terre",
+        "type": "sort",
+        "portee": "distance",
+        "normal": [
+          25,
+          28
+        ],
+        "critique": [
+          30,
+          34
+        ],
+        "critique_base_pct": 10,
+        "poids": 3
+      },
+      {
+        "sort": "Terre du Milieu sur la Lance (2 cibles adjacentes à la Lance, ×0,9)",
+        "id": 23738,
+        "element": "Terre",
+        "type": "sort",
+        "portee": "distance",
+        "normal": [
+          30,
+          34
+        ],
+        "critique": [
+          36,
+          41
+        ],
+        "critique_base_pct": 15,
+        "poids": 1.8
+      },
+      {
+        "sort": "Ydra sur la Lance (2 cibles, zone non dégressive)",
+        "id": 23723,
+        "element": "Terre",
+        "type": "sort",
+        "portee": "distance",
+        "normal": [
+          44,
+          50
+        ],
+        "critique": [
+          53,
+          60
+        ],
+        "critique_base_pct": 25,
+        "poids": 1
+      },
+      {
+        "sort": "Effondrement sur la Lance (2 cibles, zone non dégressive)",
+        "id": 23736,
+        "element": "Terre",
+        "type": "sort",
+        "portee": "distance",
+        "normal": [
+          20,
+          22
+        ],
+        "critique": [
+          24,
+          26
+        ],
+        "critique_base_pct": 15,
+        "poids": 1
+      }
+    ]
+  },
+  "bonus": {
+    "vitality": 0.15,
+    "earthElementResistPercent": 4,
+    "fireElementResistPercent": 4,
+    "waterElementResistPercent": 4,
+    "airElementResistPercent": 4,
+    "neutralElementResistPercent": 4,
+    "tackleEvade": 0.5
+  },
+  "objets": {
+    "imposes": [],
+    "interdits": [],
+    "effets_conditionnels": {
+      "694": {
+        "multiplicateur_final": 1.1
+      },
+      "20286": {
+        "soin_pv_pct": 30,
+        "multiplicateur_final": 1.02
+      },
+      "23237": {
+        "allDamageBonus": 64
+      }
+    }
+  },
+  "analyse": "Forgelance Terre critique, toujours à distance (choix utilisateur). Sorts retenus : Lance-pierre (plutôt que Javelot-foudre ; 3 PA, portée 1-5 non modifiable, cercle de 3 cases non dégressif, invoque la Lance), puis, Désarmé, sur la Lance : Terre du Milieu (plutôt que Dégagement ; 3 PA, carré de 1 case, +50 Puissance par ennemi touché pendant 2 tours, bonus NON modélisé donc profil sous-estimé), Ydra (plutôt que Muspel ; 4 PA, relance 2, étoile de 2 cases non dégressive, rappelle la Lance), Effondrement (plutôt que Lance-cyclone ; 3 PA, étoile de 2 cases non dégressive). Écartés car au contact ou rapprochant le lanceur : Soulèvement, Épieu Sismique, Talon d'Argile, Charge Héroïque, Kyrja, Vajra. Rotation validée sur 2 tours de 12 PA : T1 Lance-pierre + Terre du Milieu + Ydra (2 PA perdus), T2 Lance-pierre ×2 + Terre du Milieu + Effondrement ; par tour : Lance-pierre 1,5, Terre du Milieu 1, Ydra 0,5, Effondrement 0,5. Zones : 2 cibles (choix utilisateur), poids ×2 ; Terre du Milieu (dégressif) : cibles supposées adjacentes à la Lance, ×0,9. Typologie : 205 de jet moyen pondéré sur 6,8 lignes, 1 Puissance ≈ 2,05 dégâts/tour, 1 Dommage ≈ 6,8 dégâts/tour, soit 1 Dommage ≈ 3,3 Puissance : profil plutôt Dommages fixes (Dommages Terre). Critique utile : toutes les lignes critiquent (10 à 25 % de base, écart critique +15 à +20 %), Dommages critiques utiles. Distance : % Sorts et % Distance comptent, % Mêlée inutile. Portée inutile (aucun sort retenu à portée modifiable) : pas de contrainte. Seuils : 12 PA strict, 6 PM en compromis (400 par PM manquant). Défense faible : Vitalité 0,15, 4 par % de résistance, Fuite 0,5. Dofus conditionnels : aucun retenu (pas de réponse de l'utilisateur), Argenté Scintillant valorisé par défaut (non imposé)."
+}
